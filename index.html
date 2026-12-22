@@ -20,26 +20,30 @@
 
 <main>
   <section id="memories">
-    <div id="wall"></div>
+    <div id="wallTop" class="wall"></div>
     <h1 id="big"></h1>
-    <span class="scroll">DÉFILE ↓</span>
+    <div id="wallBottom" class="wall"></div>
+    <button class="scroll" type="button">↓&ensp;DÉFILE&ensp;↓</button>
   </section>
 
   <section id="letterSection">
     <article id="letter"></article>
-    <span class="scroll">CONTINUE ↓</span>
+    <button class="scroll" type="button">↓&ensp;CONTINUE&ensp;↓</button>
   </section>
 
   <section id="songs">
     <h2 id="songsTitle"></h2>
     <p id="songsSub"></p>
     <div id="tracks"></div>
+    <button class="scroll" type="button">↓&ensp;CONTINUE&ensp;↓</button>
   </section>
 
   <section id="finale">
     <h1 id="final"></h1>
   </section>
 </main>
+
+<canvas id="fx" aria-hidden="true"></canvas>
 
 <script src="config.js"></script>
 <script src="script.js"></script>

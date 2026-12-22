@@ -3,13 +3,13 @@
    Garde les guillemets "..." et les virgules.
    =================================================================== */
 const CONFIG = {
-  titreOnglet: "Une petite surprise pour toi...",
+  titreOnglet: "Une petite surprise pour toi",
 
   // Code à 6 chiffres (ex. votre date : 140223)
-  code: "080126",
+  code: "140223",
   indice: "le jour où tout a commencé",
 
-  grandMessage: "Anh yêu cục cưng nhiều lắm",
+  grandMessage: "Je t'aime tellement, mon amour",
 
   // Mets tes photos dans le dossier "photos" et liste leurs noms ici.
   // Attention aux majuscules : "1.JPG" et "1.jpg" sont différents en ligne.
@@ -29,7 +29,7 @@ const CONFIG = {
   titreChansons: "Nos chansons",
   sousTitreChansons: "la bande-son de nous deux",
   // Dans Spotify : ··· > Partager > Copier le lien du titre, puis colle-le entre les guillemets.
-  chansons: ["", "", "", "", ""],
+  chansons: [ "", "", "", "", "" ],
 
   messageFinal: "Je t'aime, jusqu'à la lune et retour."
 };

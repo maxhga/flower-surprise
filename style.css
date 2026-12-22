@@ -1,13 +1,20 @@
-@font-face { font-family: "Caveat"; src: url("fonts/caveat.woff2"); font-weight: 500; font-style: normal; }
-@font-face { font-family: "Dancing Script"; src: url("fonts/dancing.woff2"); font-weight: 600; font-style: normal; }
-@font-face { font-family: "Playfair Display"; src: url("fonts/playfair.woff2"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "Great Vibes"; src: url("fonts/great-vibes-vietnamese-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB; }
+@font-face { font-family: "Great Vibes"; src: url("fonts/great-vibes-latin-ext-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Great Vibes"; src: url("fonts/great-vibes-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Be Vietnam Pro"; src: url("fonts/be-vietnam-pro-vietnamese-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB; }
+@font-face { font-family: "Be Vietnam Pro"; src: url("fonts/be-vietnam-pro-latin-ext-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Be Vietnam Pro"; src: url("fonts/be-vietnam-pro-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Be Vietnam Pro"; src: url("fonts/be-vietnam-pro-vietnamese-500-normal.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB; }
+@font-face { font-family: "Be Vietnam Pro"; src: url("fonts/be-vietnam-pro-latin-ext-500-normal.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Be Vietnam Pro"; src: url("fonts/be-vietnam-pro-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { background: #a80a25; color: #fff; font-family: system-ui, sans-serif; overflow-x: hidden; }
-body.locked { overflow: hidden; height: 100vh; }
+:root { --script: "Great Vibes", "Be Vietnam Pro", cursive; --sans: "Be Vietnam Pro", system-ui, sans-serif; }
+body { background: #5e0524; color: #fff; font-family: var(--sans); overflow: hidden; }
+button { font-family: var(--sans); }
 
 /* 1. écran du code */
-#lock { position: fixed; inset: 0; z-index: 30; background: #f6f3f2; display: flex; flex-direction: column;
-  align-items: center; justify-content: center; gap: 22px; color: #555; }
+#lock { position: fixed; inset: 0; z-index: 30; background: radial-gradient(circle, #fffafa, #f6eeee); display: flex;
+  flex-direction: column; align-items: center; justify-content: center; gap: 22px; color: #555; }
 .heart { color: #b8143c; font-size: 56px; animation: beat 1.4s infinite; }
 @keyframes beat { 15% { transform: scale(1.18); } 30% { transform: scale(1); } }
 #dots { display: flex; gap: 10px; }
@@ -24,38 +31,72 @@ body.locked { overflow: hidden; height: 100vh; }
 
 /* 2. fleurs, cygnes et zoom */
 #bloom { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 40; pointer-events: none; display: none; }
-main section { min-height: 100vh; min-height: 100svh; position: relative; display: flex; flex-direction: column;
-  align-items: center; justify-content: center; padding: 48px 20px; overflow: hidden;
-  background: radial-gradient(circle at 60% 40%, #c80d2e, #8d0720); }
+/* pétales qui tombent */
+#fx { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 20; pointer-events: none; }
 
-/* 3. mur de polaroïds */
-#wall { position: absolute; inset: 0; }
-.polaroid { position: absolute; width: clamp(84px, min(24vw, 17vh), 170px); background: #fff; padding: 7px 7px 26px;
-  box-shadow: 0 8px 22px #0007; transform: rotate(var(--r)); animation: float 5s ease-in-out infinite alternate; }
-.polaroid div { aspect-ratio: 1; background: center / cover #d9a2ab; display: grid; place-items: center; font-size: 30px; }
-@keyframes float { to { transform: translateY(-14px) rotate(calc(var(--r) * -.4)); } }
-h1 { position: relative; font: 600 clamp(36px, 8vw, 76px)/1.25 "Dancing Script", cursive; text-align: center;
+/* les slides sont superposées ; script.js passe de l'une à l'autre */
+main { position: fixed; inset: 0; touch-action: none; }
+main section { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 20px 16px 62px; overflow: hidden; visibility: hidden; isolation: isolate; }
+main section.on { visibility: visible; }
+
+/* fonds */
+#memories { background: radial-gradient(circle at 50% 50%, #d6295a, #8f0c36 60%, #4d0420); }
+#letterSection { background: radial-gradient(circle at 50% 45%, #a81545, #5b0628 65%, #2e0216); }
+#songs { background: linear-gradient(160deg, #6d1149, #8d1240 45%, #340426); }
+#finale { background: linear-gradient(#12072b, #3b0d3f 55%, #8c1d4c); }
+.rose { position: absolute; z-index: -1; width: var(--size); height: var(--size); left: var(--x); top: var(--y);
+  translate: -50% -50%; pointer-events: none; animation: spin var(--speed, 60s) linear infinite; }
+@keyframes spin { to { rotate: 360deg; } }
+.moon { position: absolute; z-index: -1; top: 9%; right: 12%; width: 110px; height: 110px; border-radius: 50%;
+  background: radial-gradient(circle at 38% 35%, #fffdf2, #f6dfae); box-shadow: 0 0 40px 12px #ffe7b577, 0 0 120px 50px #ffd9a033; }
+.star { position: absolute; z-index: -1; width: 3px; height: 3px; border-radius: 50%; background: #fff;
+  box-shadow: 0 0 8px 2px #fff8; animation: twinkle 2.4s ease-in-out infinite alternate; }
+@keyframes twinkle { from { opacity: .15; transform: scale(.6); } }
+
+/* 3. les 12 polaroïds */
+#memories { justify-content: space-evenly; padding: 14px 4px 58px; }
+#memories { --w: min(30.5vw, calc((100vh - 270px) / 4)); --w: min(30.5vw, calc((100dvh - 270px) / 4)); }
+.wall { display: grid; grid-template-columns: repeat(3, var(--w)); gap: 8px 6px; justify-content: center; }
+.polaroid { width: var(--w); background: #fff; padding: 6px 6px 20px; box-shadow: 0 8px 22px #0008;
+  transform: rotate(var(--r)); animation: float 5s ease-in-out infinite alternate; }
+.polaroid div { aspect-ratio: 1; background: center / cover #e6b3bd; display: grid; place-items: center; color: #7d1a35; font-size: 13px; }
+@keyframes float { to { transform: translateY(-6px) rotate(calc(var(--r) * -.4)); } }
+@media (min-width: 700px) and (min-aspect-ratio: 1/1) {
+  #memories { --w: min(14.8vw, calc((100vh - 270px) / 2)); }
+  .wall { grid-template-columns: repeat(6, var(--w)); gap: 14px; }
+}
+
+h1 { font: 400 clamp(40px, 10vw, 86px)/1.25 var(--script); text-align: center; max-width: 100%;
   text-shadow: 0 2px 14px #000a, 0 0 22px #fff6; }
-.scroll { position: absolute; bottom: 24px; font-size: 11px; letter-spacing: 4px; opacity: .7; }
+.scroll { position: absolute; bottom: 10px; z-index: 2; padding: 12px 20px; border: 0; background: none; color: #fff;
+  font: 500 12px var(--sans); letter-spacing: 4px; white-space: nowrap; opacity: .9; cursor: pointer; text-shadow: 0 1px 6px #000a; }
+.scroll:hover, .scroll:focus-visible { opacity: 1; transform: translateY(2px); }
 
 /* 4. lettre */
-#letter { width: min(640px, 100%); padding: 40px 26px; border-radius: 18px; background: #ffffff0f;
-  border: 1px solid #ffffff2e; font: 500 clamp(21px, 4.6vw, 27px)/1.45 "Caveat", cursive; text-align: center; }
-#letter p + p { margin-top: 1em; }
+#letter { width: min(660px, 100%); max-height: 100%; overflow-y: auto; padding: clamp(16px, 4vh, 40px) 24px; border-radius: 22px;
+  background: #2e021688; border: 1px solid #ffffff38; box-shadow: 0 20px 60px #0006, inset 0 0 40px #ff8fb022;
+  font: 400 26px/1.45 var(--script); text-align: center; text-shadow: 0 1px 4px #000c; }
+#letter p + p { margin-top: .7em; }
 .todo { visibility: hidden; }
 
 /* 5. chansons */
-h2 { font: italic 700 clamp(36px, 8vw, 58px) "Playfair Display", serif; }
-#songsSub { font-size: 11px; letter-spacing: 4px; text-transform: uppercase; margin: 6px 0 28px; opacity: .8; }
-#tracks { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; width: min(1100px, 100%); }
-.track { width: min(340px, 100%); height: 104px; padding: 12px; border-radius: 18px; background: #ffffff22;
+h2 { font: 400 clamp(48px, 10vw, 74px)/1.2 var(--script); text-shadow: 0 2px 14px #000a; }
+#songsSub { font-size: 11px; letter-spacing: 4px; text-transform: uppercase; margin: 2px 0 clamp(10px, 3vh, 28px); opacity: .85; text-align: center; }
+#tracks { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(6px, 1.4vh, 16px); width: min(1100px, 100%); }
+.track { width: min(340px, 100%); height: 96px; padding: 8px; border-radius: 18px; background: #ffffff22;
   opacity: 0; transform: translateY(30px); transition: .7s; }
 .track.show { opacity: 1; transform: none; }
 .track iframe { width: 100%; height: 80px; border: 0; border-radius: 12px; }
 .track span { display: grid; place-items: center; height: 80px; border-radius: 12px; background: #181818; font-size: 14px; }
 
-/* 6. final */
-#finale { background-color: #8f0722; }
-#finale::before { content: ""; position: absolute; inset: -80px 0 0 0; opacity: .75; animation: rise 8s linear infinite;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='%23e0183c'%3E%3Cpath d='M22 34C8 24 8 12 16 12c4 0 6 4 6 4s2-4 6-4c8 0 8 12-6 22zM60 70c-9-6-9-14-4-14 3 0 4 3 4 3s1-3 4-3c5 0 5 8-4 14z'/%3E%3C/svg%3E"); }
-@keyframes rise { to { transform: translateY(80px); } }
+/* petits écrans : tout doit tenir sur une seule slide */
+@media (max-height: 700px) and (max-width: 700px) {
+  #songs { padding-top: 8px; padding-bottom: 46px; }
+  h1 { font-size: 36px; }
+  h2 { font-size: 40px; }
+  #songsSub { margin-bottom: 6px; }
+  #tracks { gap: 5px; }
+  .track { height: 84px; padding: 2px; }
+  .scroll { bottom: 2px; }
+}
